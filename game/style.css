@@ -1,0 +1,23 @@
+/* Pasang Surut shell: one fixed-size canvas stage, centred on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b2350 0%, #171233 55%, #0b0820 100%);
+  color: #f4ead2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(244, 196, 106, 0.25);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#fallback { display: none; text-align: center; }
+noscript + #fallback { display: block; }
